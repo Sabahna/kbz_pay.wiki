@@ -102,7 +102,7 @@ And then, re-place production framework and simulator framework
 in `kbz_pay/ios/Frameworks/KBZPayAPPPay.xcframework` and if you need to re-config, research and do
 it again.
 
-**You can also read my research, [How to write flutter plugin](HowTo.md). These content of my
+**You can also read my research, [How to write flutter plugin](https://github.com/Sabahna/kbz_pay/wiki/HowToWriteFlutterPlugin). These content of my
 research may be wrong, just a research!**
 
 <hr>
