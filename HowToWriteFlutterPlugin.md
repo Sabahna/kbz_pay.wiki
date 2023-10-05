@@ -124,4 +124,4 @@ how to write flutter plugin in Android and iOS.
 
 # How To Use this Plugin
 
-To use the plugin, please read [README.md](README.md) and config as the described.
+To use the plugin, please read [README.md](https://github.com/Sabahna/kbz_pay/wiki) and config as the described.
